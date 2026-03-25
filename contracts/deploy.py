@@ -48,7 +48,7 @@ load_dotenv()
 
 CHAINS = {
     "algorand": {
-        "algod_url":   "https://mainnet-api.algonode.cloud",
+        "algod_url":   "https://mainnet-api.4160.nodely.dev",
         "algod_token": "",
         "label":       "Algorand mainnet",
     },

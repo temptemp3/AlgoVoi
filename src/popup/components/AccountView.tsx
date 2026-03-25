@@ -98,7 +98,7 @@ function createPairTab(url: string) {
 }
 
 /**
- * Fetch account state directly from algonode — no chrome.runtime.sendMessage.
+ * Fetch account state directly from public algod — no chrome.runtime.sendMessage.
  * This avoids the freeze that occurs when the WC relay WebSocket is still alive
  * in the popup's JS context right after pairing.
  *
@@ -250,7 +250,7 @@ export default function AccountView() {
       };
       setMeta(m);
 
-      // Fetch chain state directly from algonode — non-blocking so the spinner
+      // Fetch chain state directly from public algod — non-blocking so the spinner
       // clears as soon as meta is ready, and avoids any sendMessage freeze.
       if (m.activeAccountId && m.accounts.length > 0) {
         const address = m.accounts.find((a) => a.id === m.activeAccountId)?.address;
@@ -830,7 +830,7 @@ function SendModal({
           );
           return;
         }
-        // 1. Get suggested params via algod (popup calls algonode directly)
+        // 1. Get suggested params via algod (popup calls RPC directly)
         const cfg = CHAINS[chain];
         const algod = new algosdk.Algodv2("", cfg.algod.url, cfg.algod.port);
         const params = await algod.getTransactionParams().do();

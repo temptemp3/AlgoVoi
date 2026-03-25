@@ -10,12 +10,12 @@ export const CHAINS: Record<string, ChainConfig> = {
     // Algorand mainnet genesis hash (verified)
     genesisHash: "wGHE2Pwdvd7S12BL5FaOP20EGYesN73ktiC1qzkkit8=",
     algod: {
-      url: import.meta.env.VITE_ALGORAND_NODE_URL ?? "https://mainnet-api.algonode.cloud",
+      url: import.meta.env.VITE_ALGORAND_NODE_URL ?? "https://mainnet-api.4160.nodely.dev",
       token: "",
       port: 443,
     },
     indexer: {
-      url: import.meta.env.VITE_ALGORAND_INDEXER_URL ?? "https://mainnet-idx.algonode.cloud",
+      url: import.meta.env.VITE_ALGORAND_INDEXER_URL ?? "https://mainnet-idx.4160.nodely.dev",
       token: "",
       port: 443,
     },

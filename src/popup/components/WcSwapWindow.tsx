@@ -80,7 +80,7 @@ export default function WcSwapWindow() {
           apiKey:    HAYSTACK_API_KEY,
           autoOptIn: true,
           feeBps:    15,
-          algodUri:   "https://mainnet-api.algonode.cloud",
+          algodUri:   "https://mainnet-api.4160.nodely.dev",
           algodToken: "",
           algodPort:  443,
           ...(HAYSTACK_REFERRER ? { referrerAddress: HAYSTACK_REFERRER } : {}),

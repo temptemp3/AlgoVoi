@@ -99,7 +99,7 @@ AI agent pairs via WC URI → AlgoVoi acts as WC wallet → agent sends algo_sig
 
 | Network | Node | Genesis ID | CAIP-2 |
 |---------|------|------------|--------|
-| Algorand Mainnet | `mainnet-api.algonode.cloud` | `mainnet-v1.0` | `algorand:mainnet-v1.0` |
+| Algorand Mainnet | `mainnet-api.4160.nodely.dev` | `mainnet-v1.0` | `algorand:mainnet-v1.0` |
 | Voi Mainnet | `mainnet-api.voi.nodely.dev` | `voimain-v1.0` | `algorand:r20fSQI8gWe_kFZziNonSPCXLwcQmH_n` |
 
 Both chains share the same ed25519 key pair and are available in a single WC agent session.

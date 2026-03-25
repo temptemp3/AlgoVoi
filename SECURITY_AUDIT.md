@@ -227,7 +227,7 @@ All 8 findings validated by local grep scan (19/19 checks PASS) and independentl
 - **WC signing timeout:** 60-second `Promise.race` on all three signing methods — prevents indefinite hang if the user's phone is unreachable.
 - **ASA batch rate-limiting:** Asset metadata fetches batched at 5 per 150ms gap to avoid 429 errors from Algorand indexer.
 - **Asset cache write error handling (W2):** `writeAssetCache` now uses callback form of `chrome.storage.local.set()` and checks `chrome.runtime.lastError`.
-- **algodUri pinned in both paths:** Both `swap-handler.ts` (background) and `SwapPanel.tsx` (popup WC path) hardcode `algodUri: "https://mainnet-api.algonode.cloud"` — prevents the RouterClient default (`mainnet-api.4160.nodely.dev`) from violating the manifest CSP.
+- **algodUri pinned in both paths:** Both `swap-handler.ts` (background) and `SwapPanel.tsx` (popup WC path) hardcode `algodUri` to the same Nodely mainnet algod URL as `CHAINS.algorand` — keeps Haystack Router aligned with manifest CSP.
 - **SWAP_QUOTE/EXECUTE not in inpage switch:** Confirmed — `routeToBackground` in `provider-bridge.ts` has no SWAP cases; dApps cannot trigger swaps on behalf of the user.
 
 ### Validation

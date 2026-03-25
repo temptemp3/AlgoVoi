@@ -18,8 +18,8 @@ function createClient(): RouterClient {
     apiKey: HAYSTACK_API_KEY,
     autoOptIn: true,
     feeBps: 15,
-    // Pin to algonode — matches our manifest CSP and host_permissions
-    algodUri: "https://mainnet-api.algonode.cloud",
+    // Pin to Nodely public algod — matches manifest CSP and host_permissions
+    algodUri: "https://mainnet-api.4160.nodely.dev",
     algodToken: "",
     algodPort: 443,
     ...(HAYSTACK_REFERRER ? { referrerAddress: HAYSTACK_REFERRER } : {}),

@@ -105,8 +105,8 @@ function SwapForm({
       apiKey: HAYSTACK_API_KEY,
       autoOptIn: true,
       feeBps: 15,
-      // Pin to algonode — matches manifest CSP; avoids 4160.nodely.dev CSP violation
-      algodUri:   "https://mainnet-api.algonode.cloud",
+      // Pin to Nodely public algod — matches manifest CSP (same as CHAINS.algorand.algod)
+      algodUri:   "https://mainnet-api.4160.nodely.dev",
       algodToken: "",
       algodPort:  443,
       ...(HAYSTACK_REFERRER ? { referrerAddress: HAYSTACK_REFERRER } : {}),
